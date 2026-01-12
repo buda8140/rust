@@ -1,0 +1,117 @@
+2026-01-12 00:26:16 | ERROR    | modules.trader:execute_deal:266 - ❌ TRADE #5: Ошибка - Ошибка покупки: Предмет "Personal Lighthouse" не найден у бота Loot.Farm
+2026-01-12 00:26:16 | ERROR    | __main__:_execute_cycle:515 - TRADE: Сделка #3 не удалась: Ошибка покупки: Предмет "Personal Lighthouse" не найден у бота Loot.Farm
+2026-01-12 00:26:24 | ERROR    | modules.trader:_buy_lootfarm_playwright:535 - Loot.Farm buy error: Page.query_selector_all: Target page, context or browser has been closed
+2026-01-12 00:26:24 | ERROR    | modules.trader:execute_deal:266 - ❌ TRADE #6: Ошибка - Ошибка покупки: Page.query_selector_all: Target page, context or browser has been closed
+2026-01-12 00:26:24 | ERROR    | __main__:_execute_cycle:515 - TRADE: Сделка #4 не удалась: Ошибка покупки: Page.query_selector_all: Target page, context or browser has been closed
+2026-01-12 00:26:25 | ERROR    | modules.trader:execute_deal:266 - ❌ TRADE #7: Ошибка - Ошибка покупки: BrowserContext.new_page: Target page, context or browser has been closed
+2026-01-12 00:26:25 | ERROR    | __main__:_execute_cycle:515 - TRADE: Сделка #5 не удалась: Ошибка покупки: BrowserContext.new_page: Target page, context or browser has been closed
+2026-01-12 00:26:25 | ERROR    | modules.telegram_bot:send_notification:783 - Ошибка отправки уведомления: Can't parse entities: can't find end of the entity starting at byte offset 126
+2026-01-12 00:26:25 | ERROR    | modules.trader:execute_deal:266 - ❌ TRADE #8: Ошибка - Ошибка покупки: BrowserContext.new_page: Target page, context or browser has been closed
+2026-01-12 00:26:25 | ERROR    | __main__:_execute_cycle:515 - TRADE: Сделка #6 не удалась: Ошибка покупки: BrowserContext.new_page: Target page, context or browser has been closed
+2026-01-12 00:26:25 | ERROR    | modules.telegram_bot:send_notification:783 - Ошибка отправки уведомления: Can't parse entities: can't find end of the entity starting at byte offset 119
+2026-01-12 00:26:26 | ERROR    | modules.trader:execute_deal:266 - ❌ TRADE #9: Ошибка - Ошибка покупки: BrowserContext.new_page: Target page, context or browser has been closed
+2026-01-12 00:26:26 | ERROR    | __main__:_execute_cycle:515 - TRADE: Сделка #7 не удалась: Ошибка покупки: BrowserContext.new_page: Target page, context or browser has been closed
+2026-01-12 00:26:26 | ERROR    | modules.telegram_bot:send_notification:783 - Ошибка отправки уведомления: Can't parse entities: can't find end of the entity starting at byte offset 130
+2026-01-12 00:26:26 | ERROR    | modules.trader:execute_deal:266 - ❌ TRADE #10: Ошибка - Ошибка покупки: BrowserContext.new_page: Target page, context or browser has been closed
+2026-01-12 00:26:26 | ERROR    | __main__:_execute_cycle:515 - TRADE: Сделка #8 не удалась: Ошибка покупки: BrowserContext.new_page: Target page, context or browser has been closed
+2026-01-12 00:26:26 | ERROR    | modules.telegram_bot:send_notification:783 - Ошибка отправки уведомления: Can't parse entities: can't find end of the entity starting at byte offset 124
+2026-01-12 00:26:27 | ERROR    | modules.trader:execute_deal:266 - ❌ TRADE #11: Ошибка - Ошибка покупки: BrowserContext.new_page: Target page, context or browser has been closed
+2026-01-12 00:26:27 | ERROR    | __main__:_execute_cycle:515 - TRADE: Сделка #9 не удалась: Ошибка покупки: BrowserContext.new_page: Target page, context or browser has been closed
+2026-01-12 00:26:27 | ERROR    | modules.telegram_bot:send_notification:783 - Ошибка отправки уведомления: Can't parse entities: can't find end of the entity starting at byte offset 127
+2026-01-12 00:26:27 | ERROR    | modules.trader:execute_deal:266 - ❌ TRADE #12: Ошибка - Ошибка покупки: BrowserContext.new_page: Target page, context or browser has been closed
+2026-01-12 00:26:27 | ERROR    | __main__:_execute_cycle:515 - TRADE: Сделка #10 не удалась: Ошибка покупки: BrowserContext.new_page: Target page, context or browser has been closed
+2026-01-12 00:26:27 | ERROR    | modules.telegram_bot:send_notification:783 - Ошибка отправки уведомления: Can't parse entities: can't find end of the entity starting at byte offset 131
+2026-01-12 00:26:58 | ERROR    | modules.scraper:get_lootfarm_balance:471 - Loot.Farm balance error: BrowserContext.new_page: Target page, context or browser has been closed
+2026-01-12 00:27:30 | ERROR    | modules.scraper:get_lootfarm_balance:471 - Loot.Farm balance error: BrowserContext.new_page: Target page, context or browser has been closed
+2026-01-12 00:29:44 | ERROR    | modules.trader:execute_deal:266 - ❌ TRADE #13: Ошибка - Ошибка покупки: Предмет "Personal Lighthouse" не найден у бота Loot.Farm
+2026-01-12 00:29:44 | ERROR    | __main__:_execute_cycle:515 - TRADE: Сделка #3 не удалась: Ошибка покупки: Предмет "Personal Lighthouse" не найден у бота Loot.Farm
+2026-01-12 00:29:53 | ERROR    | modules.trader:execute_deal:266 - ❌ TRADE #14: Ошибка - Ошибка покупки: Предмет "Toothed Knife" не найден у бота Loot.Farm
+2026-01-12 00:29:53 | ERROR    | __main__:_execute_cycle:515 - TRADE: Сделка #4 не удалась: Ошибка покупки: Предмет "Toothed Knife" не найден у бота Loot.Farm
+2026-01-12 00:30:02 | ERROR    | modules.trader:execute_deal:266 - ❌ TRADE #15: Ошибка - Ошибка покупки: Предмет "Squadron Python" не найден у бота Loot.Farm
+2026-01-12 00:30:02 | ERROR    | __main__:_execute_cycle:515 - TRADE: Сделка #5 не удалась: Ошибка покупки: Предмет "Squadron Python" не найден у бота Loot.Farm
+2026-01-12 00:30:10 | ERROR    | modules.trader:execute_deal:266 - ❌ TRADE #16: Ошибка - Ошибка покупки: Предмет "Talon LR" не найден у бота Loot.Farm
+2026-01-12 00:30:10 | ERROR    | __main__:_execute_cycle:515 - TRADE: Сделка #6 не удалась: Ошибка покупки: Предмет "Talon LR" не найден у бота Loot.Farm
+2026-01-12 00:30:19 | ERROR    | modules.trader:execute_deal:266 - ❌ TRADE #17: Ошибка - Ошибка покупки: Предмет "Bite Stone Pick Axe" не найден у бота Loot.Farm
+2026-01-12 00:30:19 | ERROR    | __main__:_execute_cycle:515 - TRADE: Сделка #7 не удалась: Ошибка покупки: Предмет "Bite Stone Pick Axe" не найден у бота Loot.Farm
+2026-01-12 00:30:28 | ERROR    | modules.trader:execute_deal:266 - ❌ TRADE #18: Ошибка - Ошибка покупки: Предмет "Wrapped Brain" не найден у бота Loot.Farm
+2026-01-12 00:30:28 | ERROR    | __main__:_execute_cycle:515 - TRADE: Сделка #8 не удалась: Ошибка покупки: Предмет "Wrapped Brain" не найден у бота Loot.Farm
+2026-01-12 00:30:37 | ERROR    | modules.trader:execute_deal:266 - ❌ TRADE #19: Ошибка - Ошибка покупки: Предмет "Legendary Chestplate" не найден у бота Loot.Farm
+2026-01-12 00:30:37 | ERROR    | __main__:_execute_cycle:515 - TRADE: Сделка #9 не удалась: Ошибка покупки: Предмет "Legendary Chestplate" не найден у бота Loot.Farm
+2026-01-12 00:30:45 | ERROR    | modules.trader:execute_deal:266 - ❌ TRADE #20: Ошибка - Ошибка покупки: Предмет "Dwarf Chestplate" не найден у бота Loot.Farm
+2026-01-12 00:30:45 | ERROR    | __main__:_execute_cycle:515 - TRADE: Сделка #10 не удалась: Ошибка покупки: Предмет "Dwarf Chestplate" не найден у бота Loot.Farm
+2026-01-12 00:31:22 | ERROR    | modules.scraper:get_lootfarm_balance:471 - Loot.Farm balance error: Page.reload: Target page, context or browser has been closed
+2026-01-12 00:59:48 | ERROR    | modules.pulse_api:login:117 - Pulse: поля для входа не найдены
+2026-01-12 00:59:48 | ERROR    | modules.scraper:scrape_all_prices:130 - ❌ Pulse: авторизация не удалась - используем резервные источники
+2026-01-12 01:01:03 | ERROR    | modules.pulse_api:login:117 - Pulse: поля для входа не найдены
+2026-01-12 01:01:03 | ERROR    | modules.scraper:scrape_all_prices:130 - ❌ Pulse: авторизация не удалась - используем резервные источники
+2026-01-12 01:49:15 | ERROR    | __main__:test_real_inventory_fix:183 - Критическая ошибка теста: cannot access local variable 'priority_deals' where it is not associated with a value
+2026-01-12 01:49:15 | ERROR    | __main__:main:200 - 
+❌ ТРЕБУЮТСЯ ДОПОЛНИТЕЛЬНЫЕ ИСПРАВЛЕНИЯ
+2026-01-12 01:51:12 | ERROR    | __main__:test_final_validation:175 - ❌ Ошибка в финальном тесте: 'list' object has no attribute 'items'
+2026-01-12 01:51:12 | ERROR    | __main__:main:197 - 
+❌ ТРЕБУЮТСЯ ИСПРАВЛЕНИЯ
+2026-01-12 01:52:46 | ERROR    | __main__:test_final_validation:125 - ❌ Не найдено арбитражных возможностей
+2026-01-12 01:52:46 | ERROR    | __main__:main:199 - 
+❌ ТРЕБУЮТСЯ ИСПРАВЛЕНИЯ
+2026-01-12 02:04:03 | ERROR    | __main__:test_final_validation:125 - ❌ Не найдено арбитражных возможностей
+2026-01-12 02:04:03 | ERROR    | __main__:main:199 - 
+❌ ТРЕБУЮТСЯ ИСПРАВЛЕНИЯ
+2026-01-12 02:13:57 | ERROR    | __main__:test_final_validation:177 - ❌ Ошибка в финальном тесте: DealValidator.validate_deal() missing 5 required positional arguments: 'buy_site', 'sell_site', 'expected_buy_price', 'expected_sell_price', and 'expected_roi'
+2026-01-12 02:13:57 | ERROR    | __main__:main:199 - 
+❌ ТРЕБУЮТСЯ ИСПРАВЛЕНИЯ
+2026-01-12 02:16:01 | ERROR    | modules.deal_validator:_get_actual_sell_price:411 - Ошибка получения цены продажи: 'dict' object has no attribute 'get_market_items'
+2026-01-12 02:16:01 | ERROR    | modules.deal_validator:_get_actual_sell_price:411 - Ошибка получения цены продажи: 'dict' object has no attribute 'get_market_items'
+2026-01-12 02:16:01 | ERROR    | modules.deal_validator:_get_actual_sell_price:411 - Ошибка получения цены продажи: 'dict' object has no attribute 'get_market_items'
+2026-01-12 02:16:01 | ERROR    | modules.deal_validator:_get_actual_sell_price:411 - Ошибка получения цены продажи: 'dict' object has no attribute 'get_market_items'
+2026-01-12 02:16:01 | ERROR    | modules.deal_validator:_get_actual_sell_price:411 - Ошибка получения цены продажи: 'dict' object has no attribute 'get_market_items'
+2026-01-12 02:16:01 | ERROR    | modules.deal_validator:_get_actual_sell_price:411 - Ошибка получения цены продажи: 'dict' object has no attribute 'get_market_items'
+2026-01-12 02:16:01 | ERROR    | modules.deal_validator:_get_actual_sell_price:411 - Ошибка получения цены продажи: 'dict' object has no attribute 'get_market_items'
+2026-01-12 02:16:01 | ERROR    | modules.deal_validator:_get_actual_sell_price:411 - Ошибка получения цены продажи: 'dict' object has no attribute 'get_market_items'
+2026-01-12 02:16:01 | ERROR    | modules.deal_validator:_get_actual_sell_price:411 - Ошибка получения цены продажи: 'dict' object has no attribute 'get_market_items'
+2026-01-12 02:16:01 | ERROR    | modules.deal_validator:_get_actual_sell_price:411 - Ошибка получения цены продажи: 'dict' object has no attribute 'get_market_items'
+2026-01-12 02:16:01 | ERROR    | modules.deal_validator:_get_actual_sell_price:411 - Ошибка получения цены продажи: 'dict' object has no attribute 'get_market_items'
+2026-01-12 02:16:01 | ERROR    | modules.deal_validator:_get_actual_sell_price:411 - Ошибка получения цены продажи: 'dict' object has no attribute 'get_market_items'
+2026-01-12 02:25:18 | ERROR    | modules.pulse_api:login:117 - Pulse: поля для входа не найдены
+2026-01-12 02:25:18 | ERROR    | modules.scraper:scrape_all_prices:135 - ❌ Pulse: авторизация не удалась - используем резервные источники
+2026-01-12 02:25:19 | ERROR    | __main__:test_final_validation:125 - ❌ Не найдено арбитражных возможностей
+2026-01-12 02:25:19 | ERROR    | __main__:main:206 - 
+❌ ТРЕБУЮТСЯ ИСПРАВЛЕНИЯ
+2026-01-12 02:27:53 | ERROR    | modules.scraper:get_lootfarm_balance:578 - Loot.Farm balance error: Page.query_selector: Target page, context or browser has been closed
+2026-01-12 02:28:25 | ERROR    | modules.scraper:get_lootfarm_balance:578 - Loot.Farm balance error: BrowserContext.new_page: Target page, context or browser has been closed
+2026-01-12 02:28:56 | ERROR    | modules.scraper:get_lootfarm_balance:578 - Loot.Farm balance error: BrowserContext.new_page: Target page, context or browser has been closed
+2026-01-12 02:28:56 | ERROR    | __main__:_handle_low_balance:350 - 🛑 Критически низкий баланс 3 циклов подряд!
+2026-01-12 02:41:37 | ERROR    | modules.deal_validator:_get_actual_sell_price:411 - Ошибка получения цены продажи: 'dict' object has no attribute 'get_market_items'
+2026-01-12 02:41:37 | ERROR    | modules.deal_validator:_get_actual_sell_price:411 - Ошибка получения цены продажи: 'dict' object has no attribute 'get_market_items'
+2026-01-12 02:41:37 | ERROR    | modules.deal_validator:_get_actual_sell_price:411 - Ошибка получения цены продажи: 'dict' object has no attribute 'get_market_items'
+2026-01-12 02:41:37 | ERROR    | modules.deal_validator:_get_actual_sell_price:411 - Ошибка получения цены продажи: 'dict' object has no attribute 'get_market_items'
+2026-01-12 02:41:37 | ERROR    | modules.deal_validator:_get_actual_sell_price:411 - Ошибка получения цены продажи: 'dict' object has no attribute 'get_market_items'
+2026-01-12 02:41:37 | ERROR    | modules.deal_validator:_get_actual_sell_price:411 - Ошибка получения цены продажи: 'dict' object has no attribute 'get_market_items'
+2026-01-12 02:41:37 | ERROR    | modules.deal_validator:_get_actual_sell_price:411 - Ошибка получения цены продажи: 'dict' object has no attribute 'get_market_items'
+2026-01-12 02:41:37 | ERROR    | modules.deal_validator:_get_actual_sell_price:411 - Ошибка получения цены продажи: 'dict' object has no attribute 'get_market_items'
+2026-01-12 02:41:37 | ERROR    | modules.deal_validator:_get_actual_sell_price:411 - Ошибка получения цены продажи: 'dict' object has no attribute 'get_market_items'
+2026-01-12 02:41:37 | ERROR    | modules.deal_validator:_get_actual_sell_price:411 - Ошибка получения цены продажи: 'dict' object has no attribute 'get_market_items'
+2026-01-12 02:41:37 | ERROR    | modules.deal_validator:_get_actual_sell_price:411 - Ошибка получения цены продажи: 'dict' object has no attribute 'get_market_items'
+2026-01-12 02:41:37 | ERROR    | modules.deal_validator:_get_actual_sell_price:411 - Ошибка получения цены продажи: 'dict' object has no attribute 'get_market_items'
+2026-01-12 02:45:45 | ERROR    | modules.deal_validator:_get_actual_sell_price:403 - Ошибка получения цены продажи: name 'expected_sell_price' is not defined
+2026-01-12 02:45:45 | ERROR    | modules.deal_validator:_get_actual_sell_price:403 - Ошибка получения цены продажи: name 'expected_sell_price' is not defined
+2026-01-12 02:45:45 | ERROR    | modules.deal_validator:_get_actual_sell_price:403 - Ошибка получения цены продажи: name 'expected_sell_price' is not defined
+2026-01-12 02:45:45 | ERROR    | modules.deal_validator:_get_actual_sell_price:403 - Ошибка получения цены продажи: name 'expected_sell_price' is not defined
+2026-01-12 02:45:45 | ERROR    | modules.deal_validator:_get_actual_sell_price:403 - Ошибка получения цены продажи: name 'expected_sell_price' is not defined
+2026-01-12 02:45:45 | ERROR    | modules.deal_validator:_get_actual_sell_price:403 - Ошибка получения цены продажи: name 'expected_sell_price' is not defined
+2026-01-12 02:45:45 | ERROR    | modules.deal_validator:_get_actual_sell_price:403 - Ошибка получения цены продажи: name 'expected_sell_price' is not defined
+2026-01-12 02:45:45 | ERROR    | modules.deal_validator:_get_actual_sell_price:403 - Ошибка получения цены продажи: name 'expected_sell_price' is not defined
+2026-01-12 02:45:45 | ERROR    | modules.deal_validator:_get_actual_sell_price:403 - Ошибка получения цены продажи: name 'expected_sell_price' is not defined
+2026-01-12 02:45:45 | ERROR    | modules.deal_validator:_get_actual_sell_price:403 - Ошибка получения цены продажи: name 'expected_sell_price' is not defined
+2026-01-12 02:45:45 | ERROR    | modules.deal_validator:_get_actual_sell_price:403 - Ошибка получения цены продажи: name 'expected_sell_price' is not defined
+2026-01-12 02:45:45 | ERROR    | modules.deal_validator:_get_actual_sell_price:403 - Ошибка получения цены продажи: name 'expected_sell_price' is not defined
+2026-01-12 02:51:37 | ERROR    | __main__:test_pulse_login_only:75 - ❌ Ошибка в тесте: 'PriceScraper' object has no attribute 'pulse_api'
+2026-01-12 02:51:37 | ERROR    | __main__:main:94 - 
+❌ ТЕСТ НЕ ПРОЙДЕН: Проблемы с входом в Pulse
+2026-01-12 02:51:37 | ERROR    | __main__:main:95 - 🔧 Нужно исправить логику входа
+2026-01-12 02:52:07 | ERROR    | __main__:test_pulse_login_only:76 - ❌ Ошибка в тесте: expected an indented block after function definition on line 125 (pulse_api.py, line 126)
+2026-01-12 02:52:07 | ERROR    | __main__:main:95 - 
+❌ ТЕСТ НЕ ПРОЙДЕН: Проблемы с входом в Pulse
+2026-01-12 02:52:07 | ERROR    | __main__:main:96 - 🔧 Нужно исправить логику входа
+2026-01-12 03:05:36 | ERROR    | __main__:test_final_validation:125 - ❌ Не найдено арбитражных возможностей
+2026-01-12 03:05:36 | ERROR    | __main__:main:206 - 
+❌ ТРЕБУЮТСЯ ИСПРАВЛЕНИЯ

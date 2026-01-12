@@ -1,0 +1,19 @@
+2026-01-11 22:59:00 | TRADE: Создана сделка #1 - Toothed Knife
+2026-01-11 22:59:08 | ❌ TRADE #1: Ошибка - Ошибка покупки: Предмет "Toothed Knife" не найден у бота Loot.Farm
+2026-01-11 22:59:08 | TRADE: Сделка #1 -> failed
+2026-01-11 22:59:08 | TRADE: Сделка не удалась: Ошибка покупки: Предмет "Toothed Knife" не найден у бота Loot.Farm
+2026-01-11 22:59:53 | TRADE: Создана сделка #2 - Toothed Knife
+2026-01-11 23:00:02 | ❌ TRADE #2: Ошибка - Ошибка покупки: Предмет "Toothed Knife" не найден у бота Loot.Farm
+2026-01-11 23:00:02 | TRADE: Сделка #2 -> failed
+2026-01-11 23:00:02 | TRADE: Сделка не удалась: Ошибка покупки: Предмет "Toothed Knife" не найден у бота Loot.Farm
+2026-01-11 23:00:48 | TRADE: Создана сделка #3 - Toothed Knife
+2026-01-11 23:00:56 | ❌ TRADE #3: Ошибка - Ошибка покупки: Предмет "Toothed Knife" не найден у бота Loot.Farm
+2026-01-11 23:00:56 | TRADE: Сделка #3 -> failed
+2026-01-11 23:00:56 | TRADE: Сделка не удалась: Ошибка покупки: Предмет "Toothed Knife" не найден у бота Loot.Farm
+2026-01-11 23:01:43 | TRADE: Создана сделка #4 - Toothed Knife
+2026-01-11 23:01:50 | ❌ TRADE #4: Ошибка - Ошибка покупки: Page.query_selector_all: Target page, context or browser has been closed
+2026-01-11 23:01:50 | TRADE: Сделка #4 -> failed
+2026-01-11 23:01:50 | TRADE: Сделка не удалась: Ошибка покупки: Page.query_selector_all: Target page, context or browser has been closed
+2026-01-11 23:12:10 | === ТЕСТ ИНТЕГРАЦИИ С PULSE.TRADEON.SPACE ===
+2026-01-11 23:20:25 | === ТЕСТ ИНТЕГРАЦИИ С PULSE.TRADEON.SPACE ===
+2026-01-11 23:21:41 | === ТЕСТ ИНТЕГРАЦИИ С PULSE.TRADEON.SPACE ===

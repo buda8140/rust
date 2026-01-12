@@ -1,0 +1,25 @@
+2026-01-11 17:23:11 | ERROR    | modules.lootfarm_api:get_prices:92 - LootFarm prices error: 404
+2026-01-11 17:28:44 | ERROR    | modules.lootfarm_api:get_prices:127 - LootFarm API error: 'list' object has no attribute 'items'
+2026-01-11 18:54:59 | ERROR    | modules.steam_manager:login_steam:230 - Steam login error: Expecting value: line 1 column 1 (char 0)
+2026-01-11 19:43:12 | ERROR    | modules.scraper:get_lootfarm_balance:324 - Loot.Farm balance error: BrowserContext.new_page: Target page, context or browser has been closed
+2026-01-11 22:42:20 | ERROR    | modules.scraper:get_lootfarm_balance:380 - Loot.Farm balance error: Page.reload: Target page, context or browser has been closed
+2026-01-11 22:51:48 | ERROR    | modules.scraper:get_lootfarm_balance:380 - Loot.Farm balance error: BrowserContext.new_page: Target page, context or browser has been closed
+2026-01-11 22:51:58 | ERROR    | modules.scraper:get_lootfarm_balance:380 - Loot.Farm balance error: BrowserContext.new_page: Target page, context or browser has been closed
+2026-01-11 22:52:19 | ERROR    | modules.scraper:get_lootfarm_balance:380 - Loot.Farm balance error: BrowserContext.new_page: Target page, context or browser has been closed
+2026-01-11 22:59:08 | ERROR    | modules.trader:execute_deal:266 - ❌ TRADE #1: Ошибка - Ошибка покупки: Предмет "Toothed Knife" не найден у бота Loot.Farm
+2026-01-11 22:59:08 | ERROR    | __main__:_execute_cycle:529 - TRADE: Сделка не удалась: Ошибка покупки: Предмет "Toothed Knife" не найден у бота Loot.Farm
+2026-01-11 23:00:02 | ERROR    | modules.trader:execute_deal:266 - ❌ TRADE #2: Ошибка - Ошибка покупки: Предмет "Toothed Knife" не найден у бота Loot.Farm
+2026-01-11 23:00:02 | ERROR    | __main__:_execute_cycle:529 - TRADE: Сделка не удалась: Ошибка покупки: Предмет "Toothed Knife" не найден у бота Loot.Farm
+2026-01-11 23:00:56 | ERROR    | modules.trader:execute_deal:266 - ❌ TRADE #3: Ошибка - Ошибка покупки: Предмет "Toothed Knife" не найден у бота Loot.Farm
+2026-01-11 23:00:56 | ERROR    | __main__:_execute_cycle:529 - TRADE: Сделка не удалась: Ошибка покупки: Предмет "Toothed Knife" не найден у бота Loot.Farm
+2026-01-11 23:01:50 | ERROR    | modules.trader:_buy_lootfarm_playwright:535 - Loot.Farm buy error: Page.query_selector_all: Target page, context or browser has been closed
+2026-01-11 23:01:50 | ERROR    | modules.trader:execute_deal:266 - ❌ TRADE #4: Ошибка - Ошибка покупки: Page.query_selector_all: Target page, context or browser has been closed
+2026-01-11 23:01:50 | ERROR    | __main__:_execute_cycle:529 - TRADE: Сделка не удалась: Ошибка покупки: Page.query_selector_all: Target page, context or browser has been closed
+2026-01-11 23:12:19 | ERROR    | modules.pulse_api:login:80 - Pulse: поля для входа не найдены
+2026-01-11 23:12:19 | ERROR    | __main__:test_pulse_integration:48 - ❌ Авторизация на Pulse не удалась
+2026-01-11 23:13:12 | ERROR    | modules.pulse_api:login:80 - Pulse: поля для входа не найдены
+2026-01-11 23:13:13 | ERROR    | modules.scraper:scrape_all_prices:127 - Pulse: авторизация не удалась
+2026-01-11 23:20:46 | ERROR    | modules.pulse_api:login:128 - Pulse: поля для входа не найдены
+2026-01-11 23:20:46 | ERROR    | __main__:test_pulse_integration:49 - ❌ Авторизация на Pulse не удалась
+2026-01-11 23:21:04 | ERROR    | modules.pulse_api:login:128 - Pulse: поля для входа не найдены
+2026-01-11 23:21:04 | ERROR    | modules.scraper:scrape_all_prices:130 - ❌ Pulse: авторизация не удалась - используем резервные источники

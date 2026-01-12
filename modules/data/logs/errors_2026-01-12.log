@@ -1,0 +1,4 @@
+2026-01-12 03:19:38 | ERROR    | __main__:test_pulse_login_only:78 - ❌ Ошибка в тесте: cannot import name 'get_pulse_api' from 'modules.pulse_api' (C:\Users\buda1337\Documents\ВСЕ БОТЫ\автоматизация раст\rust_arbitrage_bot\modules\pulse_api.py)
+2026-01-12 03:19:38 | ERROR    | __main__:main:97 - 
+❌ ТЕСТ НЕ ПРОЙДЕН: Проблемы с входом в Pulse
+2026-01-12 03:19:38 | ERROR    | __main__:main:98 - 🔧 Нужно исправить логику входа

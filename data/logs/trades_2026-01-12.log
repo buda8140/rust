@@ -1,0 +1,68 @@
+2026-01-12 00:26:07 | TRADE: Создана сделка #5 - Personal Lighthouse
+2026-01-12 00:26:16 | ❌ TRADE #5: Ошибка - Ошибка покупки: Предмет "Personal Lighthouse" не найден у бота Loot.Farm
+2026-01-12 00:26:16 | TRADE: Сделка #5 -> failed
+2026-01-12 00:26:16 | TRADE: Сделка #3 не удалась: Ошибка покупки: Предмет "Personal Lighthouse" не найден у бота Loot.Farm
+2026-01-12 00:26:16 | TRADE: Создана сделка #6 - Toothed Knife
+2026-01-12 00:26:24 | ❌ TRADE #6: Ошибка - Ошибка покупки: Page.query_selector_all: Target page, context or browser has been closed
+2026-01-12 00:26:24 | TRADE: Сделка #6 -> failed
+2026-01-12 00:26:24 | TRADE: Сделка #4 не удалась: Ошибка покупки: Page.query_selector_all: Target page, context or browser has been closed
+2026-01-12 00:26:25 | TRADE: Создана сделка #7 - Squadron Python
+2026-01-12 00:26:25 | ❌ TRADE #7: Ошибка - Ошибка покупки: BrowserContext.new_page: Target page, context or browser has been closed
+2026-01-12 00:26:25 | TRADE: Сделка #7 -> failed
+2026-01-12 00:26:25 | TRADE: Сделка #5 не удалась: Ошибка покупки: BrowserContext.new_page: Target page, context or browser has been closed
+2026-01-12 00:26:25 | TRADE: Создана сделка #8 - Talon LR
+2026-01-12 00:26:25 | ❌ TRADE #8: Ошибка - Ошибка покупки: BrowserContext.new_page: Target page, context or browser has been closed
+2026-01-12 00:26:25 | TRADE: Сделка #8 -> failed
+2026-01-12 00:26:25 | TRADE: Сделка #6 не удалась: Ошибка покупки: BrowserContext.new_page: Target page, context or browser has been closed
+2026-01-12 00:26:26 | TRADE: Создана сделка #9 - Bite Stone Pick Axe
+2026-01-12 00:26:26 | ❌ TRADE #9: Ошибка - Ошибка покупки: BrowserContext.new_page: Target page, context or browser has been closed
+2026-01-12 00:26:26 | TRADE: Сделка #9 -> failed
+2026-01-12 00:26:26 | TRADE: Сделка #7 не удалась: Ошибка покупки: BrowserContext.new_page: Target page, context or browser has been closed
+2026-01-12 00:26:26 | TRADE: Создана сделка #10 - Wrapped Brain
+2026-01-12 00:26:26 | ❌ TRADE #10: Ошибка - Ошибка покупки: BrowserContext.new_page: Target page, context or browser has been closed
+2026-01-12 00:26:26 | TRADE: Сделка #10 -> failed
+2026-01-12 00:26:26 | TRADE: Сделка #8 не удалась: Ошибка покупки: BrowserContext.new_page: Target page, context or browser has been closed
+2026-01-12 00:26:27 | TRADE: Создана сделка #11 - Dwarf Chestplate
+2026-01-12 00:26:27 | ❌ TRADE #11: Ошибка - Ошибка покупки: BrowserContext.new_page: Target page, context or browser has been closed
+2026-01-12 00:26:27 | TRADE: Сделка #11 -> failed
+2026-01-12 00:26:27 | TRADE: Сделка #9 не удалась: Ошибка покупки: BrowserContext.new_page: Target page, context or browser has been closed
+2026-01-12 00:26:27 | TRADE: Создана сделка #12 - Legendary Chestplate
+2026-01-12 00:26:27 | ❌ TRADE #12: Ошибка - Ошибка покупки: BrowserContext.new_page: Target page, context or browser has been closed
+2026-01-12 00:26:27 | TRADE: Сделка #12 -> failed
+2026-01-12 00:26:27 | TRADE: Сделка #10 не удалась: Ошибка покупки: BrowserContext.new_page: Target page, context or browser has been closed
+2026-01-12 00:29:36 | TRADE: Создана сделка #13 - Personal Lighthouse
+2026-01-12 00:29:44 | ❌ TRADE #13: Ошибка - Ошибка покупки: Предмет "Personal Lighthouse" не найден у бота Loot.Farm
+2026-01-12 00:29:44 | TRADE: Сделка #13 -> failed
+2026-01-12 00:29:44 | TRADE: Сделка #3 не удалась: Ошибка покупки: Предмет "Personal Lighthouse" не найден у бота Loot.Farm
+2026-01-12 00:29:44 | TRADE: Создана сделка #14 - Toothed Knife
+2026-01-12 00:29:53 | ❌ TRADE #14: Ошибка - Ошибка покупки: Предмет "Toothed Knife" не найден у бота Loot.Farm
+2026-01-12 00:29:53 | TRADE: Сделка #14 -> failed
+2026-01-12 00:29:53 | TRADE: Сделка #4 не удалась: Ошибка покупки: Предмет "Toothed Knife" не найден у бота Loot.Farm
+2026-01-12 00:29:53 | TRADE: Создана сделка #15 - Squadron Python
+2026-01-12 00:30:02 | ❌ TRADE #15: Ошибка - Ошибка покупки: Предмет "Squadron Python" не найден у бота Loot.Farm
+2026-01-12 00:30:02 | TRADE: Сделка #15 -> failed
+2026-01-12 00:30:02 | TRADE: Сделка #5 не удалась: Ошибка покупки: Предмет "Squadron Python" не найден у бота Loot.Farm
+2026-01-12 00:30:02 | TRADE: Создана сделка #16 - Talon LR
+2026-01-12 00:30:10 | ❌ TRADE #16: Ошибка - Ошибка покупки: Предмет "Talon LR" не найден у бота Loot.Farm
+2026-01-12 00:30:10 | TRADE: Сделка #16 -> failed
+2026-01-12 00:30:10 | TRADE: Сделка #6 не удалась: Ошибка покупки: Предмет "Talon LR" не найден у бота Loot.Farm
+2026-01-12 00:30:11 | TRADE: Создана сделка #17 - Bite Stone Pick Axe
+2026-01-12 00:30:19 | ❌ TRADE #17: Ошибка - Ошибка покупки: Предмет "Bite Stone Pick Axe" не найден у бота Loot.Farm
+2026-01-12 00:30:19 | TRADE: Сделка #17 -> failed
+2026-01-12 00:30:19 | TRADE: Сделка #7 не удалась: Ошибка покупки: Предмет "Bite Stone Pick Axe" не найден у бота Loot.Farm
+2026-01-12 00:30:19 | TRADE: Создана сделка #18 - Wrapped Brain
+2026-01-12 00:30:28 | ❌ TRADE #18: Ошибка - Ошибка покупки: Предмет "Wrapped Brain" не найден у бота Loot.Farm
+2026-01-12 00:30:28 | TRADE: Сделка #18 -> failed
+2026-01-12 00:30:28 | TRADE: Сделка #8 не удалась: Ошибка покупки: Предмет "Wrapped Brain" не найден у бота Loot.Farm
+2026-01-12 00:30:28 | TRADE: Создана сделка #19 - Legendary Chestplate
+2026-01-12 00:30:37 | ❌ TRADE #19: Ошибка - Ошибка покупки: Предмет "Legendary Chestplate" не найден у бота Loot.Farm
+2026-01-12 00:30:37 | TRADE: Сделка #19 -> failed
+2026-01-12 00:30:37 | TRADE: Сделка #9 не удалась: Ошибка покупки: Предмет "Legendary Chestplate" не найден у бота Loot.Farm
+2026-01-12 00:30:37 | TRADE: Создана сделка #20 - Dwarf Chestplate
+2026-01-12 00:30:45 | ❌ TRADE #20: Ошибка - Ошибка покупки: Предмет "Dwarf Chestplate" не найден у бота Loot.Farm
+2026-01-12 00:30:45 | TRADE: Сделка #20 -> failed
+2026-01-12 00:30:45 | TRADE: Сделка #10 не удалась: Ошибка покупки: Предмет "Dwarf Chestplate" не найден у бота Loot.Farm
+2026-01-12 02:51:36 | 🔑 ТЕСТ ВХОДА В PULSE.TRADEON.SPACE
+2026-01-12 02:52:06 | 🔑 ТЕСТ ВХОДА В PULSE.TRADEON.SPACE
+2026-01-12 02:58:41 | 🔑 ТЕСТ ВХОДА В PULSE.TRADEON.SPACE
+2026-01-12 03:08:39 | 🔑 ТЕСТ ВХОДА В PULSE.TRADEON.SPACE

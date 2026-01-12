@@ -1,0 +1,19 @@
+2026-01-12 03:16:50 | INFO     | modules.logger:setup_logger:58 - Логгер инициализирован
+2026-01-12 03:16:50 | INFO     | __main__:test_pulse_login_only:18 - 🔑 ТЕСТ ВХОДА В PULSE.TRADEON.SPACE
+2026-01-12 03:16:50 | INFO     | __main__:test_pulse_login_only:19 - ==================================================
+2026-01-12 03:19:14 | INFO     | modules.logger:setup_logger:58 - Логгер инициализирован
+2026-01-12 03:19:14 | INFO     | __main__:test_pulse_login_only:18 - 🔑 ТЕСТ ВХОДА В PULSE.TRADEON.SPACE
+2026-01-12 03:19:14 | INFO     | __main__:test_pulse_login_only:19 - ==================================================
+2026-01-12 03:19:37 | INFO     | modules.logger:setup_logger:58 - Логгер инициализирован
+2026-01-12 03:19:37 | INFO     | __main__:test_pulse_login_only:18 - 🔑 ТЕСТ ВХОДА В PULSE.TRADEON.SPACE
+2026-01-12 03:19:37 | INFO     | __main__:test_pulse_login_only:19 - ==================================================
+2026-01-12 03:19:38 | INFO     | modules.dmarket_api:init:57 - DMarket API клиент инициализирован
+2026-01-12 03:19:38 | INFO     | modules.scraper:init:75 - PriceScraper инициализирован (браузер видимый для авторизации)
+2026-01-12 03:19:38 | INFO     | __main__:test_pulse_login_only:34 - 🎯 Тестируем вход в Pulse с реальными данными...
+2026-01-12 03:19:38 | INFO     | __main__:test_pulse_login_only:35 - 📧 Email: buda8140@gmail.com
+2026-01-12 03:19:38 | INFO     | __main__:test_pulse_login_only:36 - 🔐 Password: zx22wk325
+2026-01-12 03:19:38 | ERROR    | __main__:test_pulse_login_only:78 - ❌ Ошибка в тесте: cannot import name 'get_pulse_api' from 'modules.pulse_api' (C:\Users\buda1337\Documents\ВСЕ БОТЫ\автоматизация раст\rust_arbitrage_bot\modules\pulse_api.py)
+2026-01-12 03:19:38 | INFO     | modules.scraper:close:87 - PriceScraper закрыт
+2026-01-12 03:19:38 | ERROR    | __main__:main:97 - 
+❌ ТЕСТ НЕ ПРОЙДЕН: Проблемы с входом в Pulse
+2026-01-12 03:19:38 | ERROR    | __main__:main:98 - 🔧 Нужно исправить логику входа
