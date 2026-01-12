@@ -1,0 +1,64 @@
+{
+    "sites": {
+        "dmarket": {
+            "commission": 0.05,
+            "enabled": true,
+            "has_api": true,
+            "base_url": "https://api.dmarket.com",
+            "note": "Реальный API с подписью Ed25519"
+        },
+        "lootfarm": {
+            "commission": 0.05,
+            "bonus_percent": 0.03,
+            "enabled": true,
+            "has_api": false,
+            "base_url": "https://loot.farm",
+            "note": "Цены из JSON, трейд через Playwright"
+        },
+        "tradeit": {
+            "commission": 0.05,
+            "enabled": false,
+            "has_api": false,
+            "base_url": "https://tradeit.gg",
+            "note": "ОТКЛЮЧЕН - нет публичного API"
+        },
+        "lisskins": {
+            "commission": 0.05,
+            "enabled": false,
+            "has_api": false,
+            "base_url": "https://lis-skins.ru",
+            "note": "ОТКЛЮЧЕН - API требует депозит $100"
+        }
+    },
+    "steam": {
+        "mafile_path": "C:/Users/buda1337/Documents/автоматизация раст/SDA.1.0.15/maFiles/76561199113719186.maFile",
+        "steamid": "76561199113719186",
+        "auto_confirm": true,
+        "confirm_interval": 10
+    },
+    "trading": {
+        "min_profit_percent": 10,
+        "max_deal_amount_usd": 10,
+        "min_deal_amount_usd": 2.50,
+        "pause_between_cycles_sec": 30,
+        "max_concurrent_trades": 3,
+        "min_liquidity_per_week": 15,
+        "test_mode": false
+    },
+    "risk_management": {
+        "max_trades_per_hour": 30,
+        "cool_down_after_error_min": 5,
+        "auto_withdraw_at_usd": 100,
+        "switch_account_after_bans": 3,
+        "stop_loss_percent": 20
+    },
+    "cache": {
+        "price_ttl_seconds": 30,
+        "pulse_refresh_seconds": 60
+    },
+    "validation": {
+        "max_reasonable_roi": 50,
+        "max_price_deviation": 0.10,
+        "reject_roi_above": 100
+    }
+}

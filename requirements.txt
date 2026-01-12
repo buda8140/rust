@@ -1,0 +1,30 @@
+# Core
+python-dotenv==1.0.0
+pydantic==2.5.0
+
+# Async
+aiohttp==3.9.0
+httpx==0.25.0
+
+# Database
+aiosqlite==0.19.0
+
+# Telegram
+python-telegram-bot==20.7
+
+# Browser automation
+playwright==1.40.0
+
+# Steam
+steampy==0.80
+
+# Encryption & Signing
+cryptography==41.0.0
+pynacl==1.5.0
+
+# Logging
+loguru==0.7.2
+
+# Testing
+pytest==7.4.0
+pytest-asyncio==0.21.0
